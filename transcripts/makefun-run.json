@@ -1,0 +1,26 @@
+{
+  "format": "makefun-run/1",
+  "prompt": {
+    "text": "用户已授权提交，请帮用户提交 make.fun 比赛 “News image 2026-12-06”，$100，截止 2026-12-08 08:00 CST，https://make.fun/bounty/news-image-20261206 。不要付费。\n\n提交内容在附带的文件中：entry.png 是已做好的 1024x1024 新闻图片，内含 5 条 2026-12-05/06 外媒新闻。按比赛页面要求提交：先登录 make.fun（可用 GitHub 登录，用户 GitHub 用户名 fmx951066688-rgb，已登录），Solana 收款钱包地址 4CgSfz2SnnxvoyU4DrST2bwczozWS77XFgg8r4jHfG4m（只填地址，绝不要私钥/助记词）。如比赛要求提供公开 GitHub 仓库链接和 AI agent 会话记录，就用用户 GitHub 账号 fmx951066688-rgb 新建一个公开仓库，把 entry.png 和说明放进去，再把仓库链接作为提交内容；不要用别人的仓库或地址。\n\n提交后记录提交成功状态、提交时间和提交链接/截图证据。已截止或无法提交就注明原因，不要编造已提交。完成后把结果带回来。",
+    "origin": "handed-off",
+    "via": "Muse handed the user's request to a Muse browser agent as a task"
+  },
+  "system_prompt": {
+    "status": "none",
+    "why": "No system-prompt file was available to this browser-agent session."
+  },
+  "instructions": {
+    "status": "none",
+    "why": "No CLAUDE.md, AGENTS.md or other instruction files were used in this run."
+  },
+  "mcp_servers": [],
+  "declared": {
+    "harness": "Muse browser agent",
+    "harness_version": "unknown",
+    "provider": "Muse",
+    "model": "Muse Spark",
+    "reasoning_effort": "unknown",
+    "notes": "Hand-over session: built in a cloud browser by a Muse browser agent, not one of make.fun's recorded harnesses; see transcripts/session.md. The entry image entry.png was supplied finished; this session wrote main.py, the README and the session record, and created the repository. No payment was made and no private key or seed phrase was used."
+  },
+  "context": []
+}
